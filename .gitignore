@@ -163,6 +163,6 @@ cython_debug/
 #.idea/
 
 .idea/
-conf/
+/conf/
 logs/
 prompts/
